@@ -1,3 +1,5 @@
+
+
 # Expo download and play video - example
 [Try on Expo](https://expo.io/@florentroques/expo-download-and-play-video)
 
@@ -5,6 +7,8 @@ Example for a workaround (with undocumented FileSystem API for now) to
 1. download a remote video
 2. store/cache it
 3. play it 
+
+`downloadAsyncWithoutHash` accepts `cache: true` to store the video in app cache or `cache: false` to store it in app data.
 
 **Expo SDK version at the time of the example**: 18
 
